@@ -216,7 +216,7 @@ export default [
           {
             name: "Filipe Santos",
             role: "Team Leader Science",
-            studies: "MSc Geology",
+            studies: "MSc Geophysics",
             photo: `${baseUrl}/images/team/filipe.jpg`,
             socials: {
               email: "filipe.santos@epfl-xplore.ch",
