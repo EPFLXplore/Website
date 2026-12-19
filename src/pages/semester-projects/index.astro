@@ -33,7 +33,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   <!-- Projects Grid -->
   <SemesterProjectsGrid
     client:load
-    projects={typedProjects.map((project) => ({
+    projects={typedProjects.sort((a, b) => (b.data.taken ? 0 : 1) - (a.data.taken ? 0 : 1)).map((project) => ({
       title: project.data.title,
       major: project.data.major,
       pole: project.data.pole,
